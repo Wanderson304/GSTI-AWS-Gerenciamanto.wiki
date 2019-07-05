@@ -1,0 +1,1 @@
+O AWS Well-Architected Tool ajuda a analisar o estado das cargas de trabalho e as compara às mais recentes melhores práticas de arquitetura da AWS. A ferramenta é baseada no AWS Well-Architected Framework, desenvolvido para ajudar arquitetos de nuvem a criar infraestruturas de aplicativos seguras, resilientes, eficientes e de alta performance. 
