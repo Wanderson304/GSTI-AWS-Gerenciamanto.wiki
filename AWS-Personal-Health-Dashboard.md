@@ -1,0 +1,1 @@
+O AWS Personal Health Dashboard fornece alertas e orientações de remediação quando a AWS enfrenta eventos que podem afetá-lo. Enquanto o Painel de status dos serviços exibe o status geral dos serviços da AWS, o Painel de status pessoal fornece uma exibição personalizada do desempenho e da disponibilidade dos serviços da AWS subjacentes aos seus recursos da AWS. 
