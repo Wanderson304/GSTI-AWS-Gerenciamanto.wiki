@@ -1,0 +1,1 @@
+cesse e gerencie a Amazon Web Services através de uma interface de usuário simples e intuitiva, baseada na web. Você também pode usar o aplicativo móvel do AWS Console para visualizar rapidamente os recursos, em qualquer lugar.
