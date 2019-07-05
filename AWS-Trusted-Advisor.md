@@ -1,0 +1,2 @@
+O AWS Trusted Advisor é uma ferramenta online que fornece orientações em tempo real para ajudar a provisionar recursos de acordo com as melhores práticas da AWS.
+Para estabelecer novos fluxos de trabalho, desenvolver aplicativos ou fazer parte de aprimoramentos contínuos, aproveite as recomendações fornecidas regularmente pelo Trusted Advisor para a ajudar a manter o provisionamento ideal das soluções.
