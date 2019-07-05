@@ -1,0 +1,1 @@
+A AWS Command Line Interface (CLI, interface da linha de comando) é uma ferramenta unificada para o gerenciamento de seus serviços da AWS. Com apenas uma ferramenta para fazer o download e configurar, você poderá controlar vários serviços da AWS pela linha de comando e automatizá-los usando scripts.
